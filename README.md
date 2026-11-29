@@ -260,3 +260,16 @@ class Transformer(nn.Module):
         out = self.output(h).float() # (2, 8, 128256) = (bsz, seqlen, VOCAB_SIZE)
         return out # (2, 8, 128256) = (bsz, seqlen, VOCAB_SIZE)
 ```
+
+## Citation
+If you use this implementation in your research, please cite it as follows:
+
+```bibtex
+@misc{kurt2024llama3,
+  title        = {{Llama 3} Implementation with {PyTorch}},
+  author       = {Kurt, Uygar},
+  year         = {2024},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/uygarkurt/Llama-3-PyTorch}}
+}
+```
